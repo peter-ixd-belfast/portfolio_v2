@@ -1,236 +1,45 @@
-<!DOCTYPE html>
-<!--
-  ============================================================================
-  PETER McALERNON — DESIGN PORTFOLIO
-  ----------------------------------------------------------------------------
-  EDITING GUIDE
-  - Copy: replace any text between tags (look for "PLACEHOLDER" comments).
-  - Links: replace every href="#" / "case-study-*.html" with your real URLs.
-  - Images: replace every src="https://placehold.co/..." with your image path
-    (e.g. src="images/project-1.jpg") and update the alt text to describe it.
-  - Colours & fonts: edit the :root block at the top of style.css.
-  ============================================================================
--->
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <!-- Makes the layout scale correctly on phones -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- PLACEHOLDER: browser tab title and search engine description -->
-  <title>Peter McAlernon — UX &amp; Product Designer</title>
-  <meta name="description" content="Portfolio of Peter McAlernon, UX & Product Designer." />
-
-  <!-- Link to the stylesheet (keep style.css in the same folder) -->
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-
-  <!-- ======================================================================
-       1. HERO / HEADER — full screen height, two sides
-       ====================================================================== -->
-  <header class="hero">
-    <div class="container hero__inner">
-
-      <!-- LEFT SIDE: name and job title -->
-      <div class="hero__left">
-        <h1 class="hero__name">Peter McAlernon</h1>
-        <p class="hero__title">UX &amp; Product Designer</p>
-      </div>
-
-      <!-- RIGHT SIDE: statement -->
-      <div class="hero__right">
-      <p class="hero__statement">Crafting <span class="word-creative">creative</span> solutions to <span class="word-complex">complex</span> user problems</p>
-    
-        <!-- STICKY NOTE + ARROW
-             The note links to the Projects section (#projects).
-             The arrow sits outside the note and draws itself on load. -->
-        <div class="hero-note">
-          <a class="sticky-note" href="#projects" aria-label="Scroll down to projects">
-            <span class="sticky-note__text">Projects</span> <!-- PLACEHOLDER copy -->
-          </a>
-
-          <!-- Hand-drawn arrow. Each stroke is its own path so they draw in
-               order. Edit the "d" values to change the arrow's shape. -->
-          <svg class="hero-arrow" viewBox="0 0 96 140" aria-hidden="true">
-            <!-- Shaft: leaves the note, loops once, then drops downward -->
-            <path class="hero-arrow__shaft" pathLength="1"
-                  d="M4 14 C 30 2, 66 10, 68 36 C 70 58, 40 64, 44 46 C 48 30, 76 42, 72 74 C 69 98, 58 114, 52 130" />
-            <!-- Left side of arrowhead -->
-            <path class="hero-arrow__head-1" pathLength="1" d="M37 115 C 42 120, 47 125, 52 131" />
-            <!-- Right side of arrowhead (slight overshoot for a freehand feel) -->
-            <path class="hero-arrow__head-2" pathLength="1" d="M67 117 C 62 121, 57 126, 51 133" />
-          </svg>
-        </div>  
-    
-    </div>
-
-    </div>
-  </header>
-
-  <main>
-
-    <!-- ====================================================================
-         2. PROJECTS — 3 clickable cards + "View All Projects" button
-         To add a card: copy one whole <a class="card">…</a> block.
-         ==================================================================== -->
-    <section class="section" id="projects" aria-labelledby="projects-heading">
-      <div class="container">
-        <!-- PLACEHOLDER: section heading -->
-        <h2 class="section__heading" id="projects-heading">Projects</h2>
- 
-        <!-- "card-grid--list" stacks the cards vertically: image left, text right -->
-        <div class="card-grid card-grid--list">
-
-          <!-- PROJECT CARD 1 — the whole card links to the case study -->
-          <a class="card" href="same-different.html"> <!-- PLACEHOLDER link -->
-            <img class="card__image" src=img/home/same-different-logo.jpg alt="same different logo" />
-            <div class="card__body">
-              <h3 class="card__title">same different</h3> <!-- PLACEHOLDER -->
-              <p class="card__text">Using AI to solve the Adult Autism diagnosis waiting list issue. This project contains Service, UX/Product and Brand design and follows the journey from initial idea through to interactive prototype, service design blueprint and brand guidelines.</p> <!-- PLACEHOLDER -->
-               <!-- SKILL TAGS: copy a <li class="tag"> line to add more, delete to remove -->
-              <ul class="card__tags" aria-label="Skills used">
-                <li class="tag">User Research</li>
-                <li class="tag">Prototyping</li>
-                <li class="tag">Usability Testing</li>
-                <li class="tag">UI Design</li>
-              </ul>
-              <span class="card__link-label">Read case study →</span>
-            </div>
-          </a>
-
-          <!-- PROJECT CARD 2 -->
-          <a class="card" href="cloud-identity-providers.html"> <!-- PLACEHOLDER link -->
-            <img class="card__image" src="img/home/rapid-7.jpg" alt="Rapid7 logo" />
-            <div class="card__body">
-              <h3 class="card__title">Cloud Identity Providers</h3> <!-- PLACEHOLDER -->
-              <p class="card__text">Adding essential integrations to connect third-party cloud identity providers to the Rapid7 platform. This project focuses on my UX design skills and how I worked collaboratively with both engineering and product management to deliver a key customer need for Rapid7.</p> <!-- PLACEHOLDER -->
-               <!-- SKILL TAGS: copy a <li class="tag"> line to add more, delete to remove -->
-              <ul class="card__tags" aria-label="Skills used">
-                <li class="tag">User Research</li>
-                <li class="tag">Prototyping</li>
-                <li class="tag">Usability Testing</li>
-                <li class="tag">UI Design</li>
-              </ul>
-              <span class="card__link-label">Read case study →</span>
-            </div>
-          </a>
-
-          <!-- PROJECT CARD 3 -->
-          <a class="card" href="FUTRcasestudy.html"> <!-- PLACEHOLDER link -->
-            <img class="card__image" src="img/home/futrmockup.jpg" alt="Image showing two phones with mockups of the FUTR UI on the screen." />
-            <div class="card__body">
-              <h3 class="card__title">FUTR - Accessible and Sustainable Banking for Everyone</h3> <!-- PLACEHOLDER -->
-              <p class="card__text">Brand Design for a new banking brand with a focus on sustainability. Designed as a digital only bank ready for modern life..</p> <!-- PLACEHOLDER -->
-               <!-- SKILL TAGS: copy a <li class="tag"> line to add more, delete to remove -->
-              <ul class="card__tags" aria-label="Skills used">
-                <li class="tag">User Research</li>
-                <li class="tag">Prototyping</li>
-                <li class="tag">Usability Testing</li>
-                <li class="tag">UI Design</li>
-              </ul>
-              <span class="card__link-label">Read case study →</span>
-            </div>
-          </a>
-
-        </div>
-
-        <!-- CALL TO ACTION: links to your full projects page -->
-        <div class="cta-wrapper">
-          <a class="button" href="projects.html">View All Projects</a> <!-- PLACEHOLDER link -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         3. EXPERIENCE — 2 cards using the SAME card classes as Projects
-         (no button in this section)
-         ==================================================================== -->
-    <section class="section section--alt" id="experience" aria-labelledby="experience-heading">
-      <div class="container">
-        <h2 class="section__heading" id="experience-heading">Experience</h2> <!-- PLACEHOLDER -->
-
-        <!-- "card-grid--two" only changes the column count; cards are identical -->
-        <div class="card-grid card-grid--two">
-
-          <!-- EXPERIENCE CARD 1 -->
-          <a class="card" href="rapid-7.html"> <!-- PLACEHOLDER link -->
-            <img class="card__image" src="img/home/rapid-7.png" alt="Placeholder image for Company One" />
-            <div class="card__body">
-              <h3 class="card__title">UX Design Intern - Rapid7</h3> <!-- PLACEHOLDER -->
-              <p class="card__text">June 2024 – August 2025.<br> 15 months spent working as part of a global SAAS cybersecurity company's UX design team. Working on live projects from inital research, conceptulisation through final prototyping, testing and supporting engineering with release to customers. </p> <!-- PLACEHOLDER -->
-              <span class="card__link-label">Learn more →</span>
-            </div>
-          </a>
-<!--
-          <!-- EXPERIENCE CARD 2 
-          <a class="card" href="#"> 
-            <img class="card__image" src="https://placehold.co/800x500?text=Company+2" alt="Placeholder image for Company Two" />
-            <div class="card__body">
-              <h3 class="card__title">UX Designer, Company Two</h3> 
-              <p class="card__text">2019 – 2022. A brief summary of your responsibilities and key achievements in this role.</p> 
-              <span class="card__link-label">Learn more →</span>
-            </div>
-          </a>-->
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         4. ABOUT ME — text left, circular photo right (stacks on mobile)
-         ==================================================================== -->
-    <section class="section" id="about" aria-labelledby="about-heading">
-      <div class="container about__inner">
-
-        <!-- LEFT SIDE: text -->
-        <div class="about__text">
-          <h2 class="section__heading" id="about-heading">About Me</h2>
-          <!-- PLACEHOLDER: replace with your bio -->
-           <p>My passion is to solve problems with innovative design solutions. I enjoy using design to communicate and enagage people and to improve everyone's experience with services and digital products. Being able to talk with a wide range of people, learn about their needs, and use this to implement improvements across products and services is why I chose to become a desinger.</p>
-            <p>When I'm not in front of a screen, I wnjoy spending quality time with friends and my mischievous, yet endearing Dachshund, Roxie. I'm equally drawn to the thrill of motorsport, long walks in nature and capturing it all with photography, </p>
-            <p>Giving back is a key part of my life, and currently, I'm actively involved in the Gig Buddies project and lend a hand at the Black Moon Club night.. Here, I'm committed to championing access and independence for individuals with learning disabilities and/or Autism.</p>   
-        </div>
-
-        <!-- RIGHT SIDE: profile photo (circle shape comes from style.css) -->
-        <img class="about__photo" src="img/home/circle.png" alt="Portrait of Peter McAlernon" /> <!-- PLACEHOLDER image -->
-
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ======================================================================
-       5. FOOTER — contact info and links
-       ====================================================================== -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer__inner">
-
-        <!-- Contact details -->
-        <div class="footer__contact">
-          <p class="footer__heading">Get in touch</p>
-          <p><a href="mailto:petermcalernon@gmail.com">petermcalernon@gmail.com</a></p> <!-- PLACEHOLDER -->
-          <p>Belfast, Northern Ireland</p> <!-- PLACEHOLDER -->
-        </div>
-
-        <!-- Links (add or remove <li> items as needed) -->
-        <nav aria-label="Footer">
-          <p class="footer__heading">Elsewhere</p>
-          <ul class="footer__links">
-            <li><a href="#">LinkedIn</a></li> <!-- PLACEHOLDER -->
-            <li><a href="#">Resume</a></li>   <!-- PLACEHOLDER -->
-          </ul>
-        </nav>
-
-      </div>
-
-      <!-- Copyright line -->
-      <div class="footer__bottom">
-        <p>&copy; 2026 Peter McAlernon. All rights reserved.</p>
-      </div>
-    </div>
-  </footer>
-
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UX Designer Portfolio Website</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 48px 24px;
+        font-family: system-ui, sans-serif;
+        color: #1c2024;
+      }
+      main {
+        max-width: 640px;
+        margin: 0 auto;
+      }
+      ul {
+        padding: 0;
+        list-style: none;
+      }
+      li {
+        border-bottom: 1px solid #e0e1e6;
+      }
+      a {
+        display: block;
+        padding: 12px 0;
+        color: inherit;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>UX Designer Portfolio Website</h1>
+      <ul>
+        <li><a href="/pages/homepage/">Homepage</a></li>
+        <li><a href="/pages/portfolio-site/">Portfolio Site</a></li>
+      </ul>
+    </main>
+  </body>
 </html>
