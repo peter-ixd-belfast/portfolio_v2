@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Graduate UX & Product Designer portfolio showcasing user research, interaction design, and product case studies." />
+  <title>Alex Morgan — UX &amp; Product Designer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. TOP NAVIGATION BAR
+       Update the designer name and link destinations as you add subpages.
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#" class="brand-name">Alex Morgan</a>
+
+      <!-- Mobile Hamburger Toggle (uses minimal JS below for accessibility) -->
+      <button
+        class="nav-toggle"
+        aria-controls="primary-navigation"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav id="primary-navigation" class="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="about.html" class="nav-link">About Me</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =======================================================================
+         2. HERO SECTION
+         Full viewport height (100dvh) with a scroll signifier at the bottom.
+         ======================================================================= -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Graduate UX &amp; Product Designer</p>
+        <h1 id="hero-heading" class="hero-title">
+          Designing clear, accessible digital products grounded in user research.
+        </h1>
+        <p class="hero-subtitle">
+          BSc Interaction Design graduate based in Belfast. I turn complex workflows into intuitive interfaces through prototyping, usability testing, and design systems.
+        </p>
+      </div>
+
+      <a href="#projects" class="scroll-cue" aria-label="Scroll down to selected projects">
+        <span>Scroll to explore</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 5v14M5 12l7 7 7-7" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- =======================================================================
+         3. PROJECTS SECTION (1-2-1 BENTO GRID)
+         Replace the placeholder divs inside .card-media with <img> tags when
+         your project visuals are ready (keep loading="lazy" on images).
+         ======================================================================= -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" class="section-heading">Selected Projects</h2>
+
+        <div class="bento-grid">
+
+          <!-- Row 1: Primary Project Card (Full Width) -->
+          <a href="project-1.html" class="project-card project-card--primary">
+            <div class="card-media skeleton">
+              <!-- Replace with: <img src="images/project-1.jpg" alt="ClearCare patient portal screens" loading="lazy" /> -->
+              <span class="media-placeholder-label">Primary Project Image (16:10)</span>
+            </div>
+            <div class="card-body">
+              <div class="tag-list">
+                <span class="tag">Product Design</span>
+                <span class="tag">Mobile App</span>
+                <span class="tag">2026</span>
+              </div>
+              <h3 class="card-title">ClearCare Patient Portal</h3>
+              <p class="card-subtitle">Simplifying appointment booking and prescription tracking</p>
+              <p class="card-description">
+                Redesigned an NHS-style clinic booking flow after interviewing 14 patients. Reduced average booking time by 42% and achieved WCAG AA compliance across all screens.
+              </p>
+              <span class="card-cta">Read case study &rarr;</span>
+            </div>
+          </a>
+
+          <!-- Row 2, Left: Secondary Project Card (Half Width) -->
+          <a href="project-2.html" class="project-card project-card--secondary">
+            <div class="card-media skeleton">
+              <!-- Replace with: <img src="images/project-2.jpg" alt="TransitPulse commuter app" loading="lazy" /> -->
+              <span class="media-placeholder-label">Secondary Project Image (16:10)</span>
+            </div>
+            <div class="card-body">
+              <div class="tag-list">
+                <span class="tag">UX Research</span>
+                <span class="tag">iOS</span>
+                <span class="tag">2025</span>
+              </div>
+              <h3 class="card-title">TransitPulse Commuter Companion</h3>
+              <p class="card-description">
+                Live disruption alerts and accessible route planning for daily rail and bus commuters, validated through two rounds of moderated usability testing.
+              </p>
+              <span class="card-cta">Read case study &rarr;</span>
+            </div>
+          </a>
+
+          <!-- Row 2, Right: Secondary Project Card (Half Width) -->
+          <a href="project-3.html" class="project-card project-card--secondary">
+            <div class="card-media skeleton">
+              <!-- Replace with: <img src="images/project-3.jpg" alt="Kova design system components" loading="lazy" /> -->
+              <span class="media-placeholder-label">Secondary Project Image (16:10)</span>
+            </div>
+            <div class="card-body">
+              <div class="tag-list">
+                <span class="tag">Design System</span>
+                <span class="tag">Web</span>
+                <span class="tag">2025</span>
+              </div>
+              <h3 class="card-title">Kova Component Library</h3>
+              <p class="card-description">
+                Built a scalable Figma token architecture and 35+ accessible UI components for a student fintech startup, cutting developer handoff friction.
+              </p>
+              <span class="card-cta">Read case study &rarr;</span>
+            </div>
+          </a>
+
+          <!-- Row 3: Primary Project Card (Full Width) -->
+          <a href="project-4.html" class="project-card project-card--primary">
+            <div class="card-media skeleton">
+              <!-- Replace with: <img src="images/project-4.jpg" alt="EcoTrack dashboard interface" loading="lazy" /> -->
+              <span class="media-placeholder-label">Primary Project Image (16:10)</span>
+            </div>
+            <div class="card-body">
+              <div class="tag-list">
+                <span class="tag">UX/UI Design</span>
+                <span class="tag">Web App</span>
+                <span class="tag">2025</span>
+              </div>
+              <h3 class="card-title">EcoTrack Energy Dashboard</h3>
+              <p class="card-subtitle">Helping households understand and lower daily energy use</p>
+              <p class="card-description">
+                Translated dense smart-meter telemetry into scannable daily insights and actionable savings goals, tested with 18 homeowners over a 4-week sprint.
+              </p>
+              <span class="card-cta">Read case study &rarr;</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. STRENGTHS SECTION (3x2 GRID)
+         ======================================================================= -->
+    <section id="strengths" class="section section--alt" aria-labelledby="strengths-heading">
+      <div class="container">
+        <h2 id="strengths-heading" class="section-heading">Core Strengths</h2>
+
+        <div class="strengths-grid">
+
+          <article class="strength-card">
+            <div class="strength-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
+              </svg>
+            </div>
+            <h3 class="card-title">User Research</h3>
+            <p class="card-description">
+              Planning and conducting interviews, contextual inquiry, and synthesis to uncover real user pain points before jumping to solutions.
+            </p>
+          </article>
+
+          <article class="strength-card">
+            <div class="strength-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /><rect x="3" y="14" width="7" height="7" />
+              </svg>
+            </div>
+            <h3 class="card-title">Information Architecture</h3>
+            <p class="card-description">
+              Structuring navigation, user flows, and content hierarchies so people can find what they need without friction.
+            </p>
+          </article>
+
+          <article class="strength-card">
+            <div class="strength-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9" /><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+              </svg>
+            </div>
+            <h3 class="card-title">Rapid Prototyping</h3>
+            <p class="card-description">
+              Moving quickly from paper sketches to interactive Figma prototypes to test assumptions early and iterate with confidence.
+            </p>
+          </article>
+
+          <article class="strength-card">
+            <div class="strength-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" /><circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <h3 class="card-title">Accessibility (WCAG)</h3>
+            <p class="card-description">
+              Designing for keyboard navigation, screen readers, and colour contrast from day one rather than treating accessibility as an afterthought.
+            </p>
+          </article>
+
+          <article class="strength-card">
+            <div class="strength-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2" /><polyline points="2 17 12 22 22 17" /><polyline points="2 12 12 17 22 12" />
+              </svg>
+            </div>
+            <h3 class="card-title">Design Systems</h3>
+            <p class="card-description">
+              Creating reusable components, spacing scales, and clear documentation that keep products consistent as teams grow.
+            </p>
+          </article>
+
+          <article class="strength-card">
+            <div class="strength-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3 class="card-title">Front-End Fluency</h3>
+            <p class="card-description">
+              Comfortable writing semantic HTML and CSS, enabling realistic design decisions and smooth collaboration with engineers.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. RECOMMENDATIONS SECTION (3x1 GRID)
+         ======================================================================= -->
+    <section id="recommendations" class="section" aria-labelledby="recommendations-heading">
+      <div class="container">
+        <h2 id="recommendations-heading" class="section-heading">Recommendations</h2>
+
+        <div class="recommendations-grid">
+
+          <figure class="quote-card">
+            <blockquote class="quote-text">
+              &ldquo;Alex brings a rare balance of structured research rigour and clean visual execution. They consistently asked the right questions during our placement sprint.&rdquo;
+            </blockquote>
+            <figcaption class="quote-attribution">
+              <strong>Sarah Jenkins</strong>
+              <span>Lead Product Designer, Northstar Digital</span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-card">
+            <blockquote class="quote-text">
+              &ldquo;Working with Alex on our component library made engineering handoff effortless. Every edge case and focus state was already thought through.&rdquo;
+            </blockquote>
+            <figcaption class="quote-attribution">
+              <strong>David O&rsquo;Neill</strong>
+              <span>Front-End Engineer, Kova Labs</span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-card">
+            <blockquote class="quote-text">
+              &ldquo;One of the most thoughtful interaction design graduates I have mentored—calm under pressure, open to critique, and always advocating for the end user.&rdquo;
+            </blockquote>
+            <figcaption class="quote-attribution">
+              <strong>Dr. Claire Hughes</strong>
+              <span>Senior Lecturer in Interaction Design</span>
+            </figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       6. FOOTER SECTION
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h2 class="footer-heading">Get in touch</h2>
+          <ul class="footer-list">
+            <li><a href="mailto:hello@alexmorgan.design">hello@alexmorgan.design</a></li>
+            <li>Belfast, United Kingdom</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading">Elsewhere</h2>
+          <ul class="footer-list footer-links">
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a></li>
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="assets/Alex-Morgan-CV.pdf" download>Download CV (PDF)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Alex Morgan. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal JavaScript: Mobile navigation toggle only -->
+  <script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const primaryNav = document.querySelector('.primary-nav');
+
+    navToggle.addEventListener('click', () => {
+      const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!isExpanded));
+      primaryNav.classList.toggle('is-open');
+    });
+
+    // Close mobile menu when a link is clicked
+    primaryNav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        navToggle.setAttribute('aria-expanded', 'false');
+        primaryNav.classList.remove('is-open');
+      });
+    });
+  </script>
+
+</body>
+</html>
