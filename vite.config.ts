@@ -7,7 +7,7 @@ import { defineConfig } from 'vite'
 const root = dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
-  base: '/portfoliomk2/',
+  base: '/portfolio_v2/',
   plugins: [react(), tailwindcss()],
   build: {
     rollupOptions: {
