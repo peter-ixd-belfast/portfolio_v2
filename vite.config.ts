@@ -1,9 +1,21 @@
-import { defineConfig } from 'vite'
+import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
+import { dirname, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { defineConfig } from 'vite'
+
+const root = dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
-  plugins: [react()],
-  // Replace 'ux-portfolio' with your exact GitHub repository name.
-  // If your repo is named 'YOUR-USERNAME.github.io', use '/' instead.
   base: '/portfolio_v2/',
+  plugins: [react(), tailwindcss()],
+  build: {
+    rollupOptions: {
+      input: {
+        main: resolve(root, 'index.html'),
+        "homepage": resolve(root, 'pages/homepage/index.html'),
+        "portfolio-site": resolve(root, 'pages/portfolio-site/index.html'),
+      },
+    },
+  },
 })
