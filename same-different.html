@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Case study for same different — a brand, service, and digital product enabling adults to explore their potential neurodiversity." />
+  <title>same different — Case Study | Alex Morgan</title>
+
+  <!-- Shared base styles & design tokens from your homepage -->
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Case study-specific layout styles -->
+  <link rel="stylesheet" href="case-study.css" />
+</head>
+<body>
+
+  <!-- =========================================================================
+       TOP NAVIGATION BAR
+       Keep identical to index.html so navigation feels seamless.
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-name">Alex Morgan</a>
+
+      <button
+        class="nav-toggle"
+        aria-controls="primary-navigation"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav id="primary-navigation" class="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+          <li><a href="about.html" class="nav-link">About Me</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =======================================================================
+         CASE STUDY HERO & PROJECT OVERVIEW
+         Gives hiring managers the elevator pitch, hero visual, and key facts
+         within the first 10 seconds.
+         ======================================================================= -->
+    <section class="cs-hero">
+      <div class="container">
+        <a href="index.html#projects" class="back-link">&larr; Back to all projects</a>
+
+        <div class="cs-hero-header">
+          <div class="tag-list">
+            <span class="tag">Brand Design</span>
+            <span class="tag">Service Design</span>
+            <span class="tag">Product Design</span>
+            <span class="tag">2026</span>
+          </div>
+
+          <h1 class="cs-title">same different</h1>
+          <p class="cs-lead">
+            A brand, service, and digital product enabling adults to explore their potential neurodiversity—designed to reduce friction in the UK autism diagnosis pathway, shorten waiting times, and improve user satisfaction.
+          </p>
+        </div>
+
+        <!-- Hero Showcase Image Placeholder -->
+        <figure class="cs-hero-media">
+          <div class="media-box media-box--wide skeleton">
+            <!-- Replace with: <img src="images/same-different/hero.jpg" alt="Overview of the same different mobile app, brand identity, and service blueprint" /> -->
+            <span class="media-placeholder-label">Hero Showcase Image (16:9) — e.g. App screens + dynamic logo</span>
+          </div>
+        </figure>
+
+        <!-- Scannable Project Metadata Grid -->
+        <dl class="cs-meta-grid">
+          <div class="cs-meta-item">
+            <dt>Role</dt>
+            <dd>Brand, Service &amp; Product Designer (Solo Project)</dd>
+          </div>
+          <div class="cs-meta-item">
+            <dt>Timeline</dt>
+            <dd>16 Weeks (Jan – May 2026)</dd>
+          </div>
+          <div class="cs-meta-item">
+            <dt>Target Audience</dt>
+            <dd>Adults (18+) questioning whether they may be neurodivergent</dd>
+          </div>
+          <div class="cs-meta-item">
+            <dt>Methods</dt>
+            <dd>Surveys &amp; Interviews, Desk Research, Personas, Journey Mapping, Storyboarding, Service Blueprinting, Brand Design, Wireframing, Prototyping, User Testing</dd>
+          </div>
+          <div class="cs-meta-item cs-meta-item--full">
+            <dt>Key Outcomes</dt>
+            <dd>
+              <ul class="outcome-list">
+                <li>Service Design Blueprint validated with autism specialists and support workers.</li>
+                <li>High-fidelity mobile app prototype tested across two rounds (5 participants).</li>
+                <li>Complete Brand Guidelines document and algorithmically generated dynamic logo system.</li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         MAIN CASE STUDY BODY (STICKY SIDEBAR TOC + ARTICLE CONTENT)
+         On desktop, the table of contents stays pinned on the left so
+         employers can jump straight to the sections they care about.
+         ======================================================================= -->
+    <div class="container cs-layout">
+
+      <!-- Sticky Table of Contents -->
+      <aside class="cs-toc" aria-label="Case study sections">
+        <p class="cs-toc-title">On this page</p>
+        <nav>
+          <ol class="cs-toc-list">
+            <li><a href="#problem">The Problem</a></li>
+            <li><a href="#research">Research &amp; Discovery</a></li>
+            <li><a href="#service-design">Service Design</a></li>
+            <li><a href="#product-design">Digital Product</a></li>
+            <li><a href="#brand-design">Brand Identity</a></li>
+            <li><a href="#ai-process">AI in the Process</a></li>
+            <li><a href="#outcomes">Outcomes &amp; Reflections</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <!-- Case Study Article -->
+      <article class="cs-article">
+
+        <!-- -------------------------------------------------------------------
+             SECTION 1: THE PROBLEM
+             ------------------------------------------------------------------- -->
+        <section id="problem" class="cs-section">
+          <h2>The Problem</h2>
+
+          <!-- High-Impact Stat Callouts -->
+          <div class="stat-grid">
+            <div class="stat-card">
+              <span class="stat-number">500,000+</span>
+              <span class="stat-label">Adults in the UK estimated to be autistic but unaware or waiting</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">18 mo – 5 yrs</span>
+              <span class="stat-label">Average UK wait (reaching 5 years in parts of Northern Ireland)</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">13 weeks</span>
+              <span class="stat-label">NICE guideline target from referral to assessment</span>
+            </div>
+          </div>
+
+          <p>
+            Because accessing formal support typically requires a confirmed diagnosis, adults are left without guidance on how to understand their neurodiversity, maximise their strengths, and manage day-to-day challenges.
+          </p>
+          <p>
+            The strain affects clinicians as well. Autism specialists work in small, under-resourced teams, facing constant pressure to complete assessments alongside heavy administrative workloads, meetings, and ongoing research—leading to severe stress and burnout.
+          </p>
+
+          <h3>Project Requirements</h3>
+          <p>To address both sides of the pathway, the project needed three connected deliverables:</p>
+          <ol class="cs-list">
+            <li><strong>A Service Design Blueprint</strong> mapping a start-to-finish journey from initial self-questioning to a specialist diagnostic assessment.</li>
+            <li><strong>A Digital Product Prototype</strong> enabling users to independently complete pre-assessment tasks that do not require a human specialist.</li>
+            <li><strong>A Relatable Brand Identity</strong> that users feel comfortable engaging with during a deeply personal journey of discovery.</li>
+          </ol>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+             SECTION 2: RESEARCH & DISCOVERY
+             ------------------------------------------------------------------- -->
+        <section id="research" class="cs-section">
+          <h2>Research &amp; Discovery</h2>
+          <p>
+            I began by combining lived experience of the adult autism diagnosis pathway and years of conversations with autistic people and professionals with <strong>two online surveys</strong>. These gathered qualitative and quantitative data from both neurodivergent adults and autism specialists.
+          </p>
+
+          <!-- 3-Column Survey Snippets Grid -->
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--3">
+              <div class="media-box media-box--square skeleton">
+                <!-- Replace with: <img src="images/same-different/survey-1.png" alt="Survey response snippet 1" loading="lazy" /> -->
+                <span class="media-placeholder-label">Survey Snippet 1</span>
+              </div>
+              <div class="media-box media-box--square skeleton">
+                <!-- Replace with: <img src="images/same-different/survey-2.png" alt="Survey response snippet 2" loading="lazy" /> -->
+                <span class="media-placeholder-label">Survey Snippet 2</span>
+              </div>
+              <div class="media-box media-box--square skeleton">
+                <!-- Replace with: <img src="images/same-different/survey-3.png" alt="Survey response snippet 3" loading="lazy" /> -->
+                <span class="media-placeholder-label">Survey Snippet 3</span>
+              </div>
+            </div>
+            <figcaption>Three snippets of the survey responses from neurodivergent adults and autism specialists that shaped initial ideation.</figcaption>
+          </figure>
+
+          <!-- TODO PLACEHOLDER: Replace with your 3–4 top research findings -->
+          <div class="callout-box callout-box--todo">
+            <h3>Key Research Insights (To Add)</h3>
+            <p class="todo-note">Replace the placeholders below with 3–4 concrete findings from your surveys and desk research, then remove the <code>callout-box--todo</code> class.</p>
+            <ul class="cs-list">
+              <li><strong>Insight 1:</strong> [e.g. X% of respondents reported feeling lost or unsupported while waiting for an assessment.]</li>
+              <li><strong>Insight 2:</strong> [e.g. Specialists highlighted that gathering pre-assessment history and forms consumes significant clinical time.]</li>
+              <li><strong>Insight 3:</strong> [e.g. Existing clinical tools use deficit-focused language that causes anxiety for adults exploring neurodiversity.]</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+             SECTION 3: DESIGNING A NEW SERVICE
+             ------------------------------------------------------------------- -->
+        <section id="service-design" class="cs-section">
+          <h2>Designing a New Adult Autism Diagnosis Service</h2>
+          <p>
+            Using the research insights, I mapped the <strong>current adult diagnosis pathway</strong> as a service design blueprint, colour-coding pain points (orange) and critical blockers (red) to pinpoint where a digital intervention could relieve pressure on specialists without compromising clinical quality.
+          </p>
+
+          <figure class="cs-figure">
+            <div class="media-box media-box--wide skeleton">
+              <!-- Replace with: <img src="images/same-different/blueprint-current.png" alt="Service design blueprint of the current adult autism diagnosis pathway" loading="lazy" /> -->
+              <span class="media-placeholder-label">Current Pathway Service Blueprint (Wide)</span>
+            </div>
+            <figcaption>Service design blueprint of the current Adult Autism Diagnosis Pathway, colour-coded to show pain points in orange and blockers in red.</figcaption>
+          </figure>
+
+          <p>
+            From there, I ideated and iterated on a <strong>future-state service blueprint</strong>, refining it through feedback until it stood up to the scrutiny of both autism specialists and autistic adults.
+          </p>
+
+          <figure class="cs-figure">
+            <div class="media-box media-box--wide skeleton">
+              <!-- Replace with: <img src="images/same-different/blueprint-final.png" alt="Final service design blueprint for same different" loading="lazy" /> -->
+              <span class="media-placeholder-label">Final same different Service Blueprint (Wide)</span>
+            </div>
+            <figcaption>
+              Final service design blueprint for same different.
+              <!-- TODO: Replace # with link to full-res PDF, Figma, or Miro board -->
+              <a href="#" class="inline-link" target="_blank" rel="noopener noreferrer">View full-resolution blueprint &rarr;</a>
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+             SECTION 4: DESIGNING THE DIGITAL PRODUCT
+             ------------------------------------------------------------------- -->
+        <section id="product-design" class="cs-section">
+          <h2>Designing the Digital Product</h2>
+          <p>
+            With the service blueprint validated, I defined the core requirements for the mobile app and built a mid-fidelity prototype for a first round of user testing with prospective users.
+          </p>
+
+          <!-- Round 1 Mid-Fi Screens (3 Mobile Portrait Placeholders) -->
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--3">
+              <div class="media-box media-box--phone skeleton">
+                <!-- Replace with: <img src="images/same-different/midfi-upload.png" alt="Mid-fi upload documentation screen" loading="lazy" /> -->
+                <span class="media-placeholder-label">Mid-fi: Upload Docs</span>
+              </div>
+              <div class="media-box media-box--phone skeleton">
+                <!-- Replace with: <img src="images/same-different/midfi-intro.png" alt="Mid-fi questionnaire introduction screen" loading="lazy" /> -->
+                <span class="media-placeholder-label">Mid-fi: Questionnaire Intro</span>
+              </div>
+              <div class="media-box media-box--phone skeleton">
+                <!-- Replace with: <img src="images/same-different/midfi-question.png" alt="Mid-fi question screen" loading="lazy" /> -->
+                <span class="media-placeholder-label">Mid-fi: Question Screen</span>
+              </div>
+            </div>
+            <figcaption>Three mid-fidelity screens used during the first round of user testing.</figcaption>
+          </figure>
+
+          <h3>Key Iterations from Round 1 Testing</h3>
+          <p>Testing confirmed the core concept met user needs, but uncovered five major areas for improvement:</p>
+
+          <!-- Iteration 1 -->
+          <div class="iteration-block">
+            <h4>1. Faster Time to Value in Onboarding</h4>
+            <p>
+              Users didn&rsquo;t want to create an account before knowing if the app was right for them. I redesigned the flow so users can complete the initial screener questionnaire <em>before</em> signing up, and added Single Sign-On (SSO) options.
+            </p>
+            <figure class="cs-figure">
+              <div class="media-grid media-grid--3">
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">Before: Info Screen</span>
+                </div>
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">Before: Permissions</span>
+                </div>
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">Before: Create Account</span>
+                </div>
+              </div>
+              <figcaption>Initial mid-fi onboarding flow used in Round 1 testing.</figcaption>
+            </figure>
+
+            <figure class="cs-figure">
+              <div class="media-grid media-grid--3">
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">After: Info Screen</span>
+                </div>
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">After: Get Started</span>
+                </div>
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">After: SSO Sign Up</span>
+                </div>
+              </div>
+              <figcaption>Updated hi-fi onboarding allowing users to complete the initial screener before creating an account via SSO.</figcaption>
+            </figure>
+          </div>
+
+          <!-- Iteration 2 -->
+          <div class="iteration-block">
+            <h4>2. Timeline-Based Home Screen</h4>
+            <p>
+              Users needed clearer visibility of their progress. I replaced the initial home screen with a visual timeline showing completed tasks, the immediate next step, and what lay ahead.
+            </p>
+            <figure class="cs-figure">
+              <div class="media-grid media-grid--3">
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">Mid-fi Home Screen</span>
+                </div>
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">New Direction Sketches</span>
+                </div>
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">Final Hi-fi Home Screen</span>
+                </div>
+              </div>
+              <figcaption>Evolution of the home screen from initial mid-fi mockup through sketching to the final timeline-based design.</figcaption>
+            </figure>
+          </div>
+
+          <!-- Iteration 3 -->
+          <div class="iteration-block">
+            <h4>3. Progressive Disclosure to Reduce Cognitive Load</h4>
+            <p>
+              Dense text screens felt overwhelming. I shortened on-screen copy and introduced progressive disclosure so users can expand extra detail only when they want it.
+            </p>
+            <figure class="cs-figure">
+              <div class="media-grid media-grid--3">
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">Before: Text-Heavy Intro</span>
+                </div>
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">After: Collapsed View</span>
+                </div>
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">After: Expanded Detail</span>
+                </div>
+              </div>
+              <figcaption>Questionnaire Introduction screen before and after introducing progressive disclosure.</figcaption>
+            </figure>
+          </div>
+
+          <!-- Iteration 4 -->
+          <div class="iteration-block">
+            <h4>4. Positive, Non-Medical Tone of Voice</h4>
+            <p>
+              Deficit-based medical language (such as &ldquo;traits&rdquo;) felt clinical and alienating. I reframed the copy around <strong>strengths and challenges</strong> to create a supportive, empowering experience.
+            </p>
+            <figure class="cs-figure">
+              <div class="media-grid media-grid--3">
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">Before: Mid-fi Summary</span>
+                </div>
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">After: Strengths &amp; Challenges</span>
+                </div>
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">After: Strength Detail</span>
+                </div>
+              </div>
+              <figcaption>Reframing medical terminology (&ldquo;traits&rdquo;) into strengths and challenges for a more positive tone of voice.</figcaption>
+            </figure>
+          </div>
+
+          <!-- Iteration 5 -->
+          <div class="iteration-block">
+            <h4>5. Motivating Progress Animations</h4>
+            <p>
+              Because the diagnostic journey can be emotionally demanding, I introduced subtle motion design to celebrate completed tasks and reinforce momentum.
+            </p>
+            <figure class="cs-figure">
+              <div class="media-grid media-grid--3">
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">Animation Sketches</span>
+                </div>
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">First Frame</span>
+                </div>
+                <div class="media-box media-box--phone skeleton">
+                  <span class="media-placeholder-label">Final Frame</span>
+                </div>
+              </div>
+              <figcaption>Frames from the progress animation that plays after a user completes a task.</figcaption>
+            </figure>
+          </div>
+
+          <!-- Round 2 Testing -->
+          <h3>Round 2 Testing &amp; Refinement</h3>
+          <p>
+            I ran a second round of testing on the high-fidelity interactive prototype to validate these changes. One key usability issue emerged: <strong>interactive and non-interactive elements looked too similar</strong>, leaving users unsure what was clickable.
+          </p>
+          <p>
+            I quickly refined the visual affordances to make interactive states unmistakable. Follow-up testing confirmed the fix worked and that the prototype met all initial project requirements.
+          </p>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--2">
+              <div class="media-box media-box--landscape skeleton">
+                <span class="media-placeholder-label">Before: Ambiguous Affordances</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <span class="media-placeholder-label">After: Clear Clickable States</span>
+              </div>
+            </div>
+            <figcaption>Before and after comparison showing clearer visual distinction between interactive and non-interactive items.</figcaption>
+          </figure>
+
+          <!-- TODO PLACEHOLDER: Optional Figma Prototype Link -->
+          <div class="callout-box callout-box--todo">
+            <h3>Interactive Prototype (Optional Link)</h3>
+            <p class="todo-note">If you want employers to click through your Figma prototype, add your share link below (or delete this box if not needed).</p>
+            <a href="#" class="btn-outline" target="_blank" rel="noopener noreferrer">Open Interactive Prototype &rarr;</a>
+          </div>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+             SECTION 5: BRAND IDENTITY
+             ------------------------------------------------------------------- -->
+        <section id="brand-design" class="cs-section">
+          <h2>Designing a Brand Users Can Connect With</h2>
+          <p>
+            Developing the brand ran alongside the service and product work. I established the brand&rsquo;s <strong>values, vision, and mission</strong> early so they could anchor every visual and copywriting decision.
+          </p>
+
+          <!-- Brand Strategy Cards -->
+          <div class="brand-pillars">
+            <div class="pillar-card">
+              <h3>Brand Values</h3>
+              <div class="tag-list">
+                <span class="tag">Honest</span>
+                <span class="tag">Empower</span>
+                <span class="tag">Innovate</span>
+                <span class="tag">Collaborate</span>
+                <span class="tag">Empathy</span>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <h3>Brand Vision</h3>
+              <p>
+                To innovate using the latest technology alongside human expertise to offer timely diagnosis and support for autistic adults.
+              </p>
+            </div>
+
+            <div class="pillar-card pillar-card--full">
+              <h3>Brand Mission</h3>
+              <p>
+                To bring together human expertise and technology in a single service that supports autistic adults from initial questions through to diagnosis—treating people as individuals, removing barriers to support, and ensuring users can always understand and question how our technology is used.
+              </p>
+            </div>
+          </div>
+
+          <h3>Solving the Logo Challenge: A Dynamic Identity</h3>
+          <p>
+            Designing the logo was one of the hardest parts of the project. My research showed that much of the existing iconography associated with autism is controversial—many autistic people feel these symbols were assigned <em>to</em> them rather than chosen <em>by</em> them.
+          </p>
+
+          <figure class="cs-figure">
+            <div class="media-box media-box--wide skeleton">
+              <span class="media-placeholder-label">Research into Existing Autism Iconography</span>
+            </div>
+            <figcaption>Audit of existing iconography associated with autism and why traditional symbols were avoided.</figcaption>
+          </figure>
+
+          <p>
+            Early static logo explorations failed to capture the individuality of each user&rsquo;s experience. Following a critique with my lecturer, Daniel, I explored the concept of a <strong>dynamic brand</strong>—where the logo adapts for every individual user.
+          </p>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--2">
+              <div class="media-box media-box--landscape skeleton">
+                <span class="media-placeholder-label">Static Logo Exploration 1</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <span class="media-placeholder-label">Static Logo Exploration 2</span>
+              </div>
+            </div>
+            <figcaption>Initial static logo explorations that didn&rsquo;t capture the individuality of each user.</figcaption>
+          </figure>
+
+          <p>
+            Because the <em>same different</em> journey consists of <strong>10 steps</strong> from initial screener to diagnostic decision, I designed a generative rule-based system:
+          </p>
+          <ul class="cs-list">
+            <li>Each user&rsquo;s logo is a unique <strong>10-dot constellation</strong> connected by lines.</li>
+            <li>An algorithm places the dots within a bounding square using rules for minimum spacing and non-crossing lines.</li>
+            <li>Within the app, each dot and connecting line illuminates as the user completes a step, turning the brand mark into a personal visual record of their progress.</li>
+          </ul>
+
+          <figure class="cs-figure">
+            <div class="media-box media-box--wide skeleton">
+              <span class="media-placeholder-label">Early Dynamic Logo Ideation</span>
+            </div>
+            <figcaption>Early ideation for the dynamic brand system where every user receives a unique logo.</figcaption>
+          </figure>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--3">
+              <div class="media-box media-box--square skeleton">
+                <span class="media-placeholder-label">Master Combination Mark</span>
+              </div>
+              <div class="media-box media-box--square skeleton">
+                <span class="media-placeholder-label">Generated Variant 1</span>
+              </div>
+              <div class="media-box media-box--square skeleton">
+                <span class="media-placeholder-label">Generated Variant 2</span>
+              </div>
+            </div>
+            <figcaption>Final master brand combination mark alongside two algorithmically generated user variations.</figcaption>
+          </figure>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+             SECTION 6: USING AI IN THE DESIGN PROCESS
+             ------------------------------------------------------------------- -->
+        <section id="ai-process" class="cs-section">
+          <h2>Using AI to Enhance the Design Process</h2>
+          <p>
+            Early experiments with AI generation tools (Lovable, Figma Make, and Google Stitch) showed me they weren&rsquo;t ready to take discovery research and generate a finished product. Instead, I identified two specific areas where AI could save time without compromising quality:
+          </p>
+
+          <div class="two-col-cards">
+            <div class="info-card">
+              <h3>1. Brand-Aligned UX Copywriting</h3>
+              <p>
+                Even with progressive disclosure, the prototype required extensive, realistic copy—especially for personalised questionnaire summaries. Linking a live AI agent directly into Figma proved too complex for the timeframe, so I used <strong>Google Gemini Pro</strong> with custom brand tone-of-voice and accessibility rules.
+              </p>
+              <p>
+                Strict &ldquo;neurodivergent-friendly copy&rdquo; rules initially produced robotic, slightly condescending text. By loosening the constraints, iterating on prompts, and manually editing outputs, I built a reliable workflow for consistent, empathetic copy.
+              </p>
+            </div>
+
+            <div class="info-card">
+              <h3>2. Targeted Desk Research</h3>
+              <p>
+                When refactoring the UI away from deficit-based language, I wanted to include engaging, positive facts about autism. Using Gemini Pro to surface relevant facts—which I then verified before adding to the UI—saved hours of manual searching and reading.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- -------------------------------------------------------------------
+             SECTION 7: OUTCOMES & REFLECTIONS
+             ------------------------------------------------------------------- -->
+        <section id="outcomes" class="cs-section">
+          <h2>Outcomes &amp; Reflections</h2>
+
+          <div class="two-col-cards">
+            <div class="info-card">
+              <h3>Strengths</h3>
+              <p>
+                This project reframes the autism waiting list crisis around <strong>what adults actually need</strong>, rather than what the stretched system currently offers. By pairing a validated service blueprint with a user-tested app and an inclusive, dynamic brand, it demonstrates how a user-centred digital front door can remove friction and meet people where they are.
+              </p>
+            </div>
+
+            <div class="info-card">
+              <h3>Limitations</h3>
+              <p>
+                A digital product and redesigned service cannot solve underfunding or the shortage of trained clinicians. While <em>same different</em> can handle pre-assessment tasks and provide a strong indication of neurodiversity, <strong>only a trained specialist can make a final diagnosis</strong>—human clinicians remain essential for recognising nuances such as misunderstood questions or masking.
+              </p>
+            </div>
+          </div>
+
+          <h3>Lessons Learned</h3>
+          <ul class="cs-list">
+            <li><strong>Test early, test often:</strong> Regular testing with both autistic adults and specialists uncovered issues (like unclear clickable affordances and clinical language) that dramatically improved the final outcome.</li>
+            <li><strong>Guard against scope creep:</strong> In a problem space as broad as autism diagnosis, it is easy to over-scope. I initially planned features that weren&rsquo;t achievable within 16 weeks and had to cut them later, losing some preparation time. Next time, I would invest more time upfront in defining strict MVP boundaries and a realistic timeline.</li>
+          </ul>
+        </section>
+
+      </article>
+    </div>
+
+    <!-- =======================================================================
+         NEXT PROJECT NAVIGATION
+         ======================================================================= -->
+    <nav class="next-project-bar" aria-label="Project navigation">
+      <div class="container next-project-inner">
+        <a href="index.html#projects" class="next-project-link">&larr; All Projects</a>
+        <a href="project-2.html" class="next-project-link">Next Project: TransitPulse &rarr;</a>
+      </div>
+    </nav>
+
+  </main>
+
+  <!-- =========================================================================
+       FOOTER SECTION
+       Identical to index.html for site-wide consistency.
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h2 class="footer-heading">Get in touch</h2>
+          <ul class="footer-list">
+            <li><a href="mailto:hello@alexmorgan.design">hello@alexmorgan.design</a></li>
+            <li>Belfast, United Kingdom</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading">Elsewhere</h2>
+          <ul class="footer-list footer-links">
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a></li>
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="assets/Alex-Morgan-CV.pdf" download>Download CV (PDF)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Alex Morgan. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal JavaScript: Mobile navigation toggle only -->
+  <script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const primaryNav = document.querySelector('.primary-nav');
+
+    navToggle.addEventListener('click', () => {
+      const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!isExpanded));
+      primaryNav.classList.toggle('is-open');
+    });
+
+    primaryNav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        navToggle.setAttribute('aria-expanded', 'false');
+        primaryNav.classList.remove('is-open');
+      });
+    });
+  </script>
+
+</body>
+</html>
