@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Design Archive — Four earlier UX, UI, and Brand projects spanning banking, VR, wearables, and IoT dashboards." />
+  <title>Design Archive — Case Study | Alex Morgan</title>
+
+  <!-- Shared base styles & design tokens from your homepage -->
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Case study-specific layout styles -->
+  <link rel="stylesheet" href="case-study.css" />
+</head>
+<body>
+
+  <!-- =========================================================================
+       TOP NAVIGATION BAR
+       Keep identical to index.html and project-1.html.
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-name">Alex Morgan</a>
+
+      <button
+        class="nav-toggle"
+        aria-controls="primary-navigation"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav id="primary-navigation" class="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+          <li><a href="about.html" class="nav-link">About Me</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =======================================================================
+         ARCHIVE HERO & "AT A GLANCE" MATRIX
+         Gives employers a 10-second overview of your platform range and
+         strongest outcomes before they dive into individual projects.
+         ======================================================================= -->
+    <section class="cs-hero">
+      <div class="container">
+        <a href="index.html#projects" class="back-link">&larr; Back to all projects</a>
+
+        <div class="cs-hero-header">
+          <div class="tag-list">
+            <span class="tag">Brand Identity</span>
+            <span class="tag">Virtual Reality</span>
+            <span class="tag">Wearables</span>
+            <span class="tag">Desktop UI</span>
+          </div>
+
+          <h1 class="cs-title">Design Archive</h1>
+          <p class="cs-lead">
+            Four earlier projects spanning brand identity, virtual reality, wearables, and desktop dashboards—documenting my range of design skills and how I have grown as a designer.
+          </p>
+        </div>
+
+        <!-- Archive at a Glance Comparison Table -->
+        <div class="archive-table-wrap" role="region" aria-label="Archive at a glance" tabindex="0">
+          <table class="archive-table">
+            <thead>
+              <tr>
+                <th scope="col">Project</th>
+                <th scope="col">Focus &amp; Platform</th>
+                <th scope="col">Timeline</th>
+                <th scope="col">Key Skills Demonstrated</th>
+                <th scope="col">Outcome</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="#futr" class="inline-link">1. FUTR</a></td>
+                <td>Brand Identity, Mobile App &amp; Web</td>
+                <td>12 Weeks</td>
+                <td>User surveys, brand strategy, A/B testing, UI inventory, Crazy 8s</td>
+                <td><strong>First-class grade</strong>; Brand Guidelines, app &amp; landing page</td>
+              </tr>
+              <tr>
+                <td><a href="#campus360" class="inline-link">2. Campus360</a></td>
+                <td>Virtual Reality (Spatial UX)</td>
+                <td>5 Weeks</td>
+                <td>Competitive analysis, spatial UI, 360&deg; capture, VR prototyping</td>
+                <td>Working browser &amp; headset <strong>VR prototype</strong> (Figma + Draft XR)</td>
+              </tr>
+              <tr>
+                <td><a href="#fallpal" class="inline-link">3. FallPal</a></td>
+                <td>Smartwatch (Wearable UX)</td>
+                <td>3 Weeks</td>
+                <td>Accessible design for older adults, interaction testing, critique iteration</td>
+                <td>High-fidelity <strong>smartwatch UI</strong> &amp; interaction flow</td>
+              </tr>
+              <tr>
+                <td><a href="#iot-control" class="inline-link">4. IoT Control Centre</a></td>
+                <td>Desktop Dashboard (Design Sprint)</td>
+                <td>2 Weeks</td>
+                <td>Rapid discovery, IA, dark-mode UI, WCAG contrast auditing</td>
+                <td>Presented at interview &mdash; <strong>resulted in a job offer</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         MAIN ARCHIVE BODY (STICKY SIDEBAR TOC + 4 PROJECT SECTIONS)
+         ======================================================================= -->
+    <div class="container cs-layout">
+
+      <!-- Sticky Table of Contents -->
+      <aside class="cs-toc" aria-label="Archive sections">
+        <p class="cs-toc-title">In this archive</p>
+        <nav>
+          <ol class="cs-toc-list">
+            <li><a href="#futr">1. FUTR Banking</a></li>
+            <li><a href="#campus360">2. Campus360 (VR)</a></li>
+            <li><a href="#fallpal">3. FallPal (Watch)</a></li>
+            <li><a href="#iot-control">4. IoT Control Centre</a></li>
+            <li><a href="#reflection">Growth &amp; Reflection</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <!-- Archive Article -->
+      <article class="cs-article">
+
+        <!-- ===================================================================
+             PROJECT 1: FUTR
+             =================================================================== -->
+        <section id="futr" class="cs-section">
+          <p class="archive-kicker">Project 01 &middot; Brand Identity, Mobile App &amp; Web</p>
+          <h2>FUTR &mdash; Accessible &amp; Sustainable Banking</h2>
+          <p>
+            A modern, sustainable banking brand, mobile app, and landing page designed for 16&ndash;25 year olds navigating financial independence.
+          </p>
+
+          <!-- Compact Project Metadata -->
+          <dl class="cs-meta-grid cs-meta-grid--compact">
+            <div class="cs-meta-item">
+              <dt>Role</dt>
+              <dd>Brand &amp; UI Designer</dd>
+            </div>
+            <div class="cs-meta-item">
+              <dt>Timeline</dt>
+              <dd>12 Weeks</dd>
+            </div>
+            <div class="cs-meta-item">
+              <dt>Audience</dt>
+              <dd>Young adults (16&ndash;25), with a focus on university students</dd>
+            </div>
+            <div class="cs-meta-item">
+              <dt>Outcome</dt>
+              <dd><strong>First-class grade</strong> &mdash; Brand Guidelines, Figma app &amp; landing page</dd>
+            </div>
+          </dl>
+
+          <h3>The Problem</h3>
+          <p>
+            Traditional banks rarely design around the needs of young adults, making the transition to financial independence confusing and frustrating.
+          </p>
+
+          <h3>Research &amp; Key Insight</h3>
+          <p>
+            Desk research revealed a split between traditional high-street banks (Santander, HSBC) and digital-only challengers (Monzo, Revolut). I surveyed my target audience to understand how they actually banked.
+          </p>
+          <p>
+            <strong>Key Finding:</strong> While most respondents used mobile banking daily, <strong>none used a digital-only bank</strong>, and a notable percentage still relied on in-branch services. FUTR needed to be <strong>digital-first, not digital-only</strong>.
+          </p>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--2">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-survey-bar.png" alt="Horizontal bar chart of FUTR user survey results" loading="lazy" /> -->
+                <span class="media-placeholder-label">Survey Results: Bar Chart</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-survey-pie.png" alt="Pie chart of FUTR user survey results" loading="lazy" /> -->
+                <span class="media-placeholder-label">Survey Results: Pie Chart</span>
+              </div>
+            </div>
+            <figcaption>User survey results showing that while young adults use mobile banking, they still value physical branch access.</figcaption>
+          </figure>
+
+          <h3>Building the Brand Through Feedback</h3>
+          <p>
+            Starting from five core values (<strong>Dream, Secure, Flexible, Innovative, Sustainable</strong>), I mind-mapped naming concepts down to a shortlist of five (<em>FUTR, Money Locker, Flexibank, Focus, Fitted</em>) and tested them directly with my audience&mdash;<strong>FUTR</strong> resonated most strongly.
+          </p>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--2">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-naming.png" alt="Naming exploration sheet for FUTR" loading="lazy" /> -->
+                <span class="media-placeholder-label">Brand Naming Explorations</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-miro-votes.png" alt="Miro board showing audience feedback on brand names" loading="lazy" /> -->
+                <span class="media-placeholder-label">Audience Voting (Miro Board)</span>
+              </div>
+            </div>
+            <figcaption>Naming ideation and target audience feedback that led to selecting FUTR.</figcaption>
+          </figure>
+
+          <p>
+            I then pulled typography, tone of voice, brand mark, and colour into an initial <strong>style tile</strong> for a design critique. The feedback was unanimous: while the identity worked structurally, <strong>the colour palette failed to communicate innovation and flexibility</strong>. Returning to my research, I developed a revised palette and compared it side-by-side before finalising the Brand Guidelines document.
+          </p>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--2">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-style-tile-v1.png" alt="Initial FUTR brand style tile before critique" loading="lazy" /> -->
+                <span class="media-placeholder-label">Before: Initial Style Tile</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-style-tile-v2.png" alt="Revised FUTR brand style tile with updated colour palette" loading="lazy" /> -->
+                <span class="media-placeholder-label">After: Revised Colour Palette</span>
+              </div>
+            </div>
+            <figcaption>Brand style tile before and after incorporating critique feedback on the colour palette.</figcaption>
+          </figure>
+
+          <h3>Extending the Brand to Digital Products</h3>
+          <ul class="cs-list">
+            <li><strong>FUTR Banking App:</strong> I ran a full interface inventory of my own Ulster Bank app to identify usability gaps, then redesigned and rebranded the experience for FUTR with micro-animations and clearer visual hierarchy.</li>
+            <li><strong>Bank Landing Page:</strong> Using a <strong>Crazy 8s</strong> rapid ideation exercise, I explored multiple layouts before sketching and refining the final marketing landing page.</li>
+          </ul>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--2">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-inventory.png" alt="Interface inventory of Ulster Bank app" loading="lazy" /> -->
+                <span class="media-placeholder-label">Ulster Bank Interface Inventory</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-app.png" alt="Figma prototype of the FUTR banking app" loading="lazy" /> -->
+                <span class="media-placeholder-label">FUTR App Figma Prototype</span>
+              </div>
+            </div>
+            <figcaption>Interface inventory of an existing banking app alongside the rebranded FUTR mobile prototype.</figcaption>
+          </figure>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--3">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-crazy8s.png" alt="Crazy 8s ideation sketches for FUTR landing page" loading="lazy" /> -->
+                <span class="media-placeholder-label">Crazy 8s Exercise</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-landing-sketch.png" alt="Refined sketch for FUTR landing page" loading="lazy" /> -->
+                <span class="media-placeholder-label">Landing Page Sketch</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-landing-final.png" alt="Final FUTR landing page design" loading="lazy" /> -->
+                <span class="media-placeholder-label">Final Landing Page</span>
+              </div>
+            </div>
+            <figcaption>Progression of the FUTR landing page from Crazy 8s ideation to final high-fidelity design.</figcaption>
+          </figure>
+
+          <!-- TODO PLACEHOLDER: Add links to Brand Guidelines PDF / Figma files -->
+          <div class="callout-box callout-box--todo">
+            <h3>Project Deliverables (Add Links)</h3>
+            <p class="todo-note">Replace the <code>#</code> links below with your Brand Guidelines PDF and Figma prototypes, then remove <code>callout-box--todo</code>.</p>
+            <div class="btn-group">
+              <a href="#" class="btn-outline" target="_blank" rel="noopener noreferrer">Brand Guidelines (PDF) &rarr;</a>
+              <a href="#" class="btn-outline" target="_blank" rel="noopener noreferrer">FUTR App Prototype &rarr;</a>
+              <a href="#" class="btn-outline" target="_blank" rel="noopener noreferrer">Landing Page Design &rarr;</a>
+            </div>
+          </div>
+
+          <h3>Outcome &amp; Growth Takeaway</h3>
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--2">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-wallet.png" alt="FUTR brand applied to a digital wallet" loading="lazy" /> -->
+                <span class="media-placeholder-label">Digital Wallet Mockup</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/futr-signage.png" alt="FUTR hanging branch signage mockup" loading="lazy" /> -->
+                <span class="media-placeholder-label">Physical Branch Signage</span>
+              </div>
+            </div>
+            <figcaption>Brand mockups showing FUTR applied to both digital wallets and physical branch touchpoints.</figcaption>
+          </figure>
+
+          <blockquote class="cs-blockquote">
+            <p>&ldquo;Guidelines document contains good rationales for your design choices&hellip; App design shows good consideration of scale and sizing and applies your brand well. Commendable use of micro animations, colour and icons.&rdquo;</p>
+            <footer>&mdash; University Module Tutor Feedback (First-Class Grade)</footer>
+          </blockquote>
+
+          <div class="takeaway-box">
+            <strong>What I took forward:</strong> As my first end-to-end branding project, FUTR taught me the power of <strong>fast, lightweight validation</strong>. When I was stuck between brandmark options, a quick A/B test with target users gave me clear data within hours&mdash;a habit of continuous testing I carried into every project after.
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             PROJECT 2: CAMPUS360
+             =================================================================== -->
+        <section id="campus360" class="cs-section">
+          <p class="archive-kicker">Project 02 &middot; Virtual Reality (Spatial UX)</p>
+          <h2>Campus360 &mdash; Exploring the UN SDGs in VR</h2>
+          <p>
+            A Virtual Reality campus tour helping undergraduate students connect the UN&rsquo;s 17 Sustainable Development Goals to everyday life.
+          </p>
+
+          <dl class="cs-meta-grid cs-meta-grid--compact">
+            <div class="cs-meta-item">
+              <dt>Role</dt>
+              <dd>UX Designer</dd>
+            </div>
+            <div class="cs-meta-item">
+              <dt>Timeline</dt>
+              <dd>5 Weeks</dd>
+            </div>
+            <div class="cs-meta-item">
+              <dt>Audience</dt>
+              <dd>Undergraduate students &amp; educators in the UK</dd>
+            </div>
+            <div class="cs-meta-item">
+              <dt>Outcome</dt>
+              <dd>Working <strong>VR Prototype</strong> viewable in-browser and on a VR headset</dd>
+            </div>
+          </dl>
+
+          <h3>The Problem</h3>
+          <p>
+            Existing learning resources around the UN Sustainable Development Goals (SDGs) are written in a formal style and are difficult to relate to everyday student life in the UK.
+          </p>
+
+          <h3>Discovery &amp; The Mid-Project Pivot</h3>
+          <p>
+            After researching the SDGs and analysing educational apps, I created student and educator personas (synthesising multiple AI-assisted drafts to avoid generic, single-prompt outputs) and set three acceptance criteria: the app had to be <strong>interactive</strong>, show SDGs in a <strong>real-world context</strong>, and support <strong>deep understanding</strong>.
+          </p>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--3">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/campus-mindmap.png" alt="Campus360 initial ideation mind map" loading="lazy" /> -->
+                <span class="media-placeholder-label">Ideation Mind Map</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/campus-persona-sarah.png" alt="User persona: Sarah (Student)" loading="lazy" /> -->
+                <span class="media-placeholder-label">Persona: Sarah</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/campus-persona-michael.png" alt="User persona: Michael (Educator)" loading="lazy" /> -->
+                <span class="media-placeholder-label">Persona: Michael</span>
+              </div>
+            </div>
+            <figcaption>Initial ideation mind map and aggregated student and educator personas.</figcaption>
+          </figure>
+
+          <p>
+            My initial concept was an <strong>Augmented Reality (AR)</strong> app. However, once I began mapping user flows and testing technical feasibility, I realised I had no practical way to build a working AR prototype that could communicate my vision. Rather than forcing a flawed approach, I pivoted to <strong>Virtual Reality (VR)</strong>&mdash;capturing real 360&deg; photography of the Ulster University campus with an Insta360 One X camera to showcase the university&rsquo;s live sustainability initiatives.
+          </p>
+
+          <h3>Designing &amp; Prototyping for Spatial UI</h3>
+          <ul class="cs-list">
+            <li><strong>Spatial Layout:</strong> Because VR was a new medium for me, I studied <strong>Apple&rsquo;s visionOS guidelines</strong> to inform comfortable window proportions and sketched UI layouts for 1920&times;1080 Figma frames.</li>
+            <li><strong>Lo-Fi to Hi-Fi:</strong> I mapped the user flow and site map, built rapid wireframes in <strong>Whimsical</strong>, and aligned the visual identity (<em>Campus360</em>) with Ulster University&rsquo;s colour palette so the tour could also serve as a university showcase.</li>
+            <li><strong>VR Prototyping:</strong> Using the <strong>Draft XR</strong> Figma plug-in, I paired flat Figma screens with my 360&deg; campus photos&mdash;iterating by publishing directly to the browser to check spatial legibility and navigation.</li>
+          </ul>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--2">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/campus-flow.png" alt="Campus360 user flow diagram" loading="lazy" /> -->
+                <span class="media-placeholder-label">User Flow Diagram</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/campus-sitemap.png" alt="Campus360 site map" loading="lazy" /> -->
+                <span class="media-placeholder-label">Site Map</span>
+              </div>
+            </div>
+            <figcaption>User flow and site map planning content structure for the VR campus tour.</figcaption>
+          </figure>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--3">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/campus-sketches.png" alt="Initial spatial UI sketches for Campus360" loading="lazy" /> -->
+                <span class="media-placeholder-label">Spatial UI Sketches</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/campus-lofi.png" alt="Low-fidelity Whimsical wireframes for Campus360" loading="lazy" /> -->
+                <span class="media-placeholder-label">Whimsical Lo-Fi Wireframes</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/campus-styleguide.png" alt="Campus360 style guide" loading="lazy" /> -->
+                <span class="media-placeholder-label">Campus360 Style Guide</span>
+              </div>
+            </div>
+            <figcaption>From initial visionOS-inspired sketches and Whimsical wireframes to the final style guide.</figcaption>
+          </figure>
+
+          <figure class="cs-figure">
+            <div class="media-box media-box--wide skeleton">
+              <!-- Replace with: <img src="images/archive/campus-hifi.png" alt="High-fidelity Campus360 VR screens in Figma" loading="lazy" /> -->
+              <span class="media-placeholder-label">High-Fidelity Figma Screens for Draft XR (Wide)</span>
+            </div>
+            <figcaption>High-fidelity Figma frames linked to 360&deg; campus photography via Draft XR.</figcaption>
+          </figure>
+
+          <!-- TODO PLACEHOLDER: Add Figma & Draft XR VR Prototype links -->
+          <div class="callout-box callout-box--todo">
+            <h3>Explore the VR Prototype (Add Links)</h3>
+            <p class="todo-note">Replace the <code>#</code> links below with your Figma file and live Draft XR VR prototype, then remove <code>callout-box--todo</code>.</p>
+            <div class="btn-group">
+              <a href="#" class="btn-outline" target="_blank" rel="noopener noreferrer">View Figma File &rarr;</a>
+              <a href="#" class="btn-outline" target="_blank" rel="noopener noreferrer">Launch VR Prototype &rarr;</a>
+            </div>
+          </div>
+
+          <div class="takeaway-box">
+            <strong>What I took forward:</strong> The biggest lesson was <strong>knowing when to let go of a good idea that isn&rsquo;t viable</strong>. Abandoning my AR research felt difficult, but because my underlying user research was solid, pivoting to VR saved the project and gave me confidence in adapting mid-sprint.
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             PROJECT 3: FALLPAL
+             =================================================================== -->
+        <section id="fallpal" class="cs-section">
+          <p class="archive-kicker">Project 03 &middot; Smartwatch (Wearable UX)</p>
+          <h2>FallPal &mdash; Smartwatch Fall Detection for Older Adults</h2>
+          <p>
+            A wearable fall-detection app designed around glanceability, simplicity, and the accessibility needs of older users living independently.
+          </p>
+
+          <dl class="cs-meta-grid cs-meta-grid--compact">
+            <div class="cs-meta-item">
+              <dt>Role</dt>
+              <dd>UX Designer</dd>
+            </div>
+            <div class="cs-meta-item">
+              <dt>Timeline</dt>
+              <dd>3 Weeks</dd>
+            </div>
+            <div class="cs-meta-item">
+              <dt>Audience</dt>
+              <dd>Older adults living independently, and their carers</dd>
+            </div>
+            <div class="cs-meta-item">
+              <dt>Outcome</dt>
+              <dd>High-fidelity <strong>smartwatch UI screens</strong> &amp; fall response flow in Figma</dd>
+            </div>
+          </dl>
+
+          <h3>The Problem</h3>
+          <p>
+            Older adults want to maintain their independence, yet the increasing risk of trips and falls creates constant anxiety for both them and their families.
+          </p>
+
+          <h3>Designing for Two Constraints: Small Screens &amp; Older Users</h3>
+          <p>
+            After mind-mapping wearable concepts and validating a gap in the market through competitive analysis, I defined user and job stories&mdash;including the critical ability to <strong>dismiss false alarms</strong> so users don&rsquo;t panic loved ones or waste emergency resources.
+          </p>
+          <p>
+            Because this was my first project for both smartwatches and older adults, I researched platform and accessibility guidelines before sketching:
+          </p>
+          <ul class="cs-list">
+            <li><strong>Smartwatch UX:</strong> Design for glanceability, one clear call to action per screen, minimal clutter, and voice/non-visual support.</li>
+            <li><strong>Older-Adult Accessibility:</strong> High colour contrast, readable text (16pt+ minimum), labelled icons, tap targets larger than Apple&rsquo;s 44&times;44px baseline, and generous interaction timeouts.</li>
+          </ul>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--2">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/fallpal-mindmap.png" alt="Mind map of smartwatch app ideas" loading="lazy" /> -->
+                <span class="media-placeholder-label">Smartwatch Ideation Mind Map</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/fallpal-sketches.png" alt="Initial sketches for FallPal smartwatch screens" loading="lazy" /> -->
+                <span class="media-placeholder-label">Initial Screen Sketches</span>
+              </div>
+            </div>
+            <figcaption>Early ideation and screen sketches scoped tightly to core fall detection for the 3-week timeline.</figcaption>
+          </figure>
+
+          <h3>Tap vs. Swipe: Choosing the Right Interaction</h3>
+          <p>
+            I built low-fidelity Figma mockups to test whether users should <strong>tap buttons</strong> or <strong>swipe</strong> to respond to a fall alert. Feedback made the decision clear: swiping on a tiny screen is difficult for older adults&mdash;especially immediately after a fall when they may be shaken or injured. I committed to <strong>large, unmistakable buttons</strong> and mapped the full flow in Miro before moving to hi-fi.
+          </p>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--3">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/fallpal-lofi.png" alt="Low-fidelity tap vs swipe mockups" loading="lazy" /> -->
+                <span class="media-placeholder-label">Lo-Fi: Tap vs. Swipe</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/fallpal-flow.png" alt="Miro user flow for FallPal" loading="lazy" /> -->
+                <span class="media-placeholder-label">Miro User Flow</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/fallpal-final-sketches.png" alt="Final paper sketches for FallPal" loading="lazy" /> -->
+                <span class="media-placeholder-label">Final Paper Sketches</span>
+              </div>
+            </div>
+            <figcaption>Testing tap vs. swipe interactions, mapping the full user flow, and finalising screen sketches.</figcaption>
+          </figure>
+
+          <h3>The Design Critique Turning Point</h3>
+          <p>
+            I named the product <strong>FallPal</strong> to feel like a reassuring companion rather than a restrictive monitoring device, and presented my high-fidelity screens at a group critique.
+          </p>
+          <p>
+            The moment my designs appeared on the big screen, a major flaw jumped out: <strong>the white text on my red and green buttons failed colour contrast standards.</strong> Critique also flagged overly light font weights, an unnecessary icon on the check-in screen, and room to make tap targets even larger. I overhauled every screen to fix the contrast, strengthen typography, and maximise button size.
+          </p>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--2">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/fallpal-critique-before.png" alt="FallPal screens before critique showing low-contrast buttons" loading="lazy" /> -->
+                <span class="media-placeholder-label">Before Critique (Low Contrast)</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/fallpal-critique-after.png" alt="Updated FallPal screens with accessible contrast and larger buttons" loading="lazy" /> -->
+                <span class="media-placeholder-label">After Critique (Accessible Final)</span>
+              </div>
+            </div>
+            <figcaption>Before and after the design critique, resolving colour contrast, font weight, and button sizing.</figcaption>
+          </figure>
+
+          <!-- TODO PLACEHOLDER: Add Figma file link -->
+          <div class="callout-box callout-box--todo">
+            <h3>Explore the Figma File (Add Link)</h3>
+            <p class="todo-note">Replace the <code>#</code> link below with your FallPal Figma file, then remove <code>callout-box--todo</code>.</p>
+            <a href="#" class="btn-outline" target="_blank" rel="noopener noreferrer">View FallPal Figma File &rarr;</a>
+          </div>
+
+          <div class="takeaway-box">
+            <strong>What I took forward:</strong> Accessibility basics&mdash;especially <strong>colour contrast&mdash;are non-negotiable</strong> and must be verified before work ever reaches a critique. Catching that mistake early made me far more rigorous in every project that followed.
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             PROJECT 4: IOT CONTROL CENTRE
+             =================================================================== -->
+        <section id="iot-control" class="cs-section">
+          <p class="archive-kicker">Project 04 &middot; Desktop Dashboard (2-Week Design Sprint)</p>
+          <h2>IoT Control Centre &mdash; Unified Home Security Dashboard</h2>
+          <p>
+            A two-week desktop UI sprint bringing six smart home devices into a single security dashboard&mdash;presented at a job interview and resulting in a job offer.
+          </p>
+
+          <dl class="cs-meta-grid cs-meta-grid--compact">
+            <div class="cs-meta-item">
+              <dt>Role</dt>
+              <dd>UX/UI Designer</dd>
+            </div>
+            <div class="cs-meta-item">
+              <dt>Timeline</dt>
+              <dd>2 Weeks</dd>
+            </div>
+            <div class="cs-meta-item">
+              <dt>Audience</dt>
+              <dd>Tech-savvy homeowners managing multiple IoT devices</dd>
+            </div>
+            <div class="cs-meta-item">
+              <dt>Outcome</dt>
+              <dd>Interactive Figma prototype &mdash; <strong>resulted in a job offer</strong></dd>
+            </div>
+          </dl>
+
+          <h3>The Problem</h3>
+          <p>
+            Many homeowners own multiple IoT devices (cameras, smart speakers, sensors) capable of improving home security, yet have no unified dashboard to monitor alerts or toggle &ldquo;Home&rdquo; vs. &ldquo;Away&rdquo; rules across all devices at once.
+          </p>
+
+          <h3>Rapid Discovery Under a Two-Week Deadline</h3>
+          <p>With only two weeks alongside university coursework, I focused on high-leverage discovery:</p>
+          <ol class="cs-list">
+            <li><strong>Competitive Analysis:</strong> Audited existing smart cameras, speakers, and companion apps to identify standard UI patterns and pain points.</li>
+            <li><strong>Provisional Persona &amp; Empathy Map:</strong> Because there wasn&rsquo;t time for formal user interviews, I used ChatGPT to generate a provisional persona grounded in my brief and problem statements, then built an empathy map to challenge my own assumptions.</li>
+            <li><strong>Information Architecture:</strong> Translated user needs into a prioritised feature list, user flow, and site map before sketching layouts.</li>
+          </ol>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--3">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/iot-competitor.png" alt="IoT competitor analysis" loading="lazy" /> -->
+                <span class="media-placeholder-label">Competitor Analysis</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/iot-persona.png" alt="Provisional user persona and empathy map" loading="lazy" /> -->
+                <span class="media-placeholder-label">Persona &amp; Empathy Map</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/iot-sitemap.png" alt="IoT Control Centre user flow and site map" loading="lazy" /> -->
+                <span class="media-placeholder-label">User Flow &amp; Site Map</span>
+              </div>
+            </div>
+            <figcaption>Rapid discovery artefacts used to align features and information architecture within a two-week sprint.</figcaption>
+          </figure>
+
+          <h3>Dark-Mode UI &amp; Proactive Accessibility Checks</h3>
+          <p>
+            I sketched multiple desktop layouts, refined spacing and hierarchy in lo-fi Figma wireframes, and designed a minimalist <strong>dark-mode interface</strong> suited to a tech-savvy audience. Colour followed existing mental models (red for security alerts, orange for primary actions).
+          </p>
+          <p>
+            Applying the lesson I learned from <em>FallPal</em>, I audited my hi-fi screens with the <strong>Stark accessibility plug-in</strong>. It caught that white text on my orange buttons failed contrast guidelines&mdash;so I switched the button labels to black before building the final interactive prototype, including live alert states.
+          </p>
+
+          <figure class="cs-figure">
+            <div class="media-grid media-grid--2">
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/iot-lofi.png" alt="Low-fidelity wireframes for IoT Control Centre" loading="lazy" /> -->
+                <span class="media-placeholder-label">Sketches &amp; Lo-Fi Wireframes</span>
+              </div>
+              <div class="media-box media-box--landscape skeleton">
+                <!-- Replace with: <img src="images/archive/iot-styleguide.png" alt="Dark-mode style guide with Stark-verified contrast" loading="lazy" /> -->
+                <span class="media-placeholder-label">Dark-Mode Style Guide</span>
+              </div>
+            </div>
+            <figcaption>Low-fidelity layout exploration and dark-mode style guide audited with Stark for WCAG contrast.</figcaption>
+          </figure>
+
+          <figure class="cs-figure">
+            <div class="media-box media-box--wide skeleton">
+              <!-- Replace with: <img src="images/archive/iot-hifi.png" alt="Final high-fidelity IoT Control Centre dashboard" loading="lazy" /> -->
+              <span class="media-placeholder-label">Final Hi-Fi IoT Dashboard &amp; Alert State (Wide)</span>
+            </div>
+            <figcaption>Final high-fidelity desktop dashboard prototype presented at interview.</figcaption>
+          </figure>
+
+          <!-- TODO PLACEHOLDER: Add Figma file link -->
+          <div class="callout-box callout-box--todo">
+            <h3>Explore the Figma File (Add Link)</h3>
+            <p class="todo-note">Replace the <code>#</code> link below with your IoT Control Centre Figma file, then remove <code>callout-box--todo</code>.</p>
+            <a href="#" class="btn-outline" target="_blank" rel="noopener noreferrer">View IoT Dashboard Figma File &rarr;</a>
+          </div>
+
+          <div class="takeaway-box">
+            <strong>What I took forward:</strong> This sprint proved I can deliver high-quality, accessible UI under tight commercial pressure. It also marked the start of my pragmatic approach to AI&mdash;using it not as a replacement for user research, but as a structured way to stress-test assumptions when timelines are compressed.
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             OVERALL REFLECTION & GROWTH ARC
+             =================================================================== -->
+        <section id="reflection" class="cs-section">
+          <h2>Reflection: How These Projects Shaped Me</h2>
+          <p>
+            Looking across these four projects&mdash;and seeing how they fed into my major project, <a href="project-1.html" class="inline-link">same different</a>&mdash;four clear threads stand out in my growth as a designer:
+          </p>
+
+          <div class="two-col-cards">
+            <div class="info-card">
+              <h3>Platform Versatility</h3>
+              <p>
+                Designing for mobile, desktop dark mode, smartwatches, and 360&deg; VR taught me to adapt to each medium&rsquo;s physical and cognitive constraints rather than repeating one template.
+              </p>
+            </div>
+
+            <div class="info-card">
+              <h3>Accessibility as a Habit</h3>
+              <p>
+                Moving from missing contrast in a critique (<em>FallPal</em>), to auditing proactively with Stark (<em>IoT Control Centre</em>), to baking WCAG AA and neurodivergent-friendly copy into <em>same different</em> from day one.
+              </p>
+            </div>
+
+            <div class="info-card">
+              <h3>Comfort with Critique &amp; Pivoting</h3>
+              <p>
+                Whether overhauling a colour palette (<em>FUTR</em>) or pivoting from AR to VR mid-project (<em>Campus360</em>), I learned not to get precious about early ideas when evidence points to a better path.
+              </p>
+            </div>
+
+            <div class="info-card">
+              <h3>Pragmatic Use of Tools &amp; Time</h3>
+              <p>
+                Learning how to scope tightly for 2-week sprints and use AI responsibly to speed up workflows without sacrificing critical thinking.
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </article>
+    </div>
+
+    <!-- =======================================================================
+         NEXT PROJECT NAVIGATION
+         ======================================================================= -->
+    <nav class="next-project-bar" aria-label="Project navigation">
+      <div class="container next-project-inner">
+        <a href="index.html#projects" class="next-project-link">&larr; All Projects</a>
+        <a href="project-1.html" class="next-project-link">Featured Case Study: same different &rarr;</a>
+      </div>
+    </nav>
+
+  </main>
+
+  <!-- =========================================================================
+       FOOTER SECTION
+       Identical to index.html and project-1.html.
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h2 class="footer-heading">Get in touch</h2>
+          <ul class="footer-list">
+            <li><a href="mailto:hello@alexmorgan.design">hello@alexmorgan.design</a></li>
+            <li>Belfast, United Kingdom</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading">Elsewhere</h2>
+          <ul class="footer-list footer-links">
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a></li>
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="assets/Alex-Morgan-CV.pdf" download>Download CV (PDF)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Alex Morgan. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal JavaScript: Mobile navigation toggle only -->
+  <script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const primaryNav = document.querySelector('.primary-nav');
+
+    navToggle.addEventListener('click', () => {
+      const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!isExpanded));
+      primaryNav.classList.toggle('is-open');
+    });
+
+    primaryNav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        navToggle.setAttribute('aria-expanded', 'false');
+        primaryNav.classList.remove('is-open');
+      });
+    });
+  </script>
+
+</body>
+</html>
