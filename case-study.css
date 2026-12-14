@@ -473,3 +473,125 @@
     align-items: flex-start;
   }
 }
+/* ==========================================================================
+   DESIGN ARCHIVE ADDITIONS
+   Styles for the "At a Glance" table, compact project metadata,
+   tutor feedback blockquotes, and growth takeaway callouts.
+   ========================================================================== */
+
+/* Responsive wrapper for the "Archive at a Glance" table */
+.archive-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.archive-table {
+  width: 100%;
+  min-width: 680px; /* Keeps columns readable; scrolls horizontally on mobile */
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.archive-table th,
+.archive-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: top;
+}
+
+.archive-table th {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-subtle);
+  background-color: var(--color-bg-alt);
+}
+
+.archive-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.archive-table td {
+  color: var(--color-text-muted);
+}
+
+.archive-table td strong {
+  color: var(--color-text);
+}
+
+/* Eyebrow label above each project heading (e.g. "Project 01 · Brand") */
+.archive-kicker {
+  margin: 0 0 8px !important;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-subtle) !important;
+}
+
+/* Compact 2-column metadata grid used inside individual archive sections */
+.cs-meta-grid--compact {
+  grid-template-columns: repeat(2, 1fr);
+  padding: 20px 24px;
+  margin: 24px 0 32px;
+  background-color: var(--color-bg-alt);
+}
+
+/* Tutor / client quote styling */
+.cs-blockquote {
+  margin: 28px 0;
+  padding: 20px 24px;
+  border-left: 3px solid var(--color-text);
+  background-color: var(--color-bg-alt);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.cs-blockquote p {
+  margin: 0 0 8px;
+  font-style: italic;
+  color: var(--color-text);
+}
+
+.cs-blockquote footer {
+  font-size: 0.85rem;
+  color: var(--color-text-subtle);
+}
+
+/* Highlighted "What I took forward" box at the end of each project */
+.takeaway-box {
+  margin-top: 28px;
+  padding: 20px 24px;
+  background-color: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--color-text);
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.takeaway-box strong {
+  color: var(--color-text);
+}
+
+/* Horizontal button group for multiple deliverable links */
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.btn-group .btn-outline {
+  margin-top: 0;
+}
+
+@media (max-width: 680px) {
+  .cs-meta-grid--compact {
+    grid-template-columns: 1fr;
+  }
+}
