@@ -448,7 +448,7 @@ a {
   margin: 0;
   font-size: 0.95rem;
   color: var(--color-text-muted);
-  text-indent: -0.5em hanging; /* tweak to match your font */
+  text-indent: 0.1em hanging; /* tweak to match your font */
 }
 
 @supports (hanging-punctuation: first) {
