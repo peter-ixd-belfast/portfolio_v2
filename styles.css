@@ -188,7 +188,7 @@ a {
 }
 
 .hero-content {
-  max-width: 780px;
+  max-width: var(--container-max);
   margin: auto;
 }
 
