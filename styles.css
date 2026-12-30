@@ -4,7 +4,7 @@
    ========================================================================== */
 :root {
   /* Neutral Wireframe Palette */
-  --color-bg:#e6eae8; /*#F4F4F6*/
+  --color-bg: #f2f4f3; /*#F4F4F6*/
   --color-bg-alt: #E6E6E9;
   --color-surface: #ffffff;
   --color-surface-muted: #ededf0;
