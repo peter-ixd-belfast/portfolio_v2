@@ -94,6 +94,7 @@ a {
 }
 
 .section--alt {
+  padding: 96px 0;
   background-color: var(--color-bg-alt);
   border-top: 1px solid var(--color-border);
   border-bottom: 1px solid var(--color-border);
