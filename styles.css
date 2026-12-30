@@ -276,15 +276,15 @@ a {
 }
 
 .same-different{
-background-image: linear-gradient(130deg, #665372 5%, #fcf5ff 50%);
+background-image: linear-gradient(130deg, #665372 15%, #fcf5ff 60%);
 }
 
 .rapid7{
-background-image: linear-gradient(130deg, #C64815 5%, #ffffff 50%);
+background-image: linear-gradient(130deg, #C64815 15%, #ffffff 60%);
 }
 
 .portfolio{
-background-image: linear-gradient(130deg, #002B14 5%, #e3fbee 50%);
+background-image: linear-gradient(130deg, #002B14 15%, #e3fbee 60%);
 }
 
 /* Row 2: Half-width secondary cards (image top, text bottom) */
