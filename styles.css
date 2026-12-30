@@ -4,8 +4,8 @@
    ========================================================================== */
 :root {
   /* Neutral Wireframe Palette */
-  --color-bg: #f5f6f5; /*#F4F4F6*/
-  --color-bg-alt: #e6e8e7; /*#E6E6E9;*/
+  --color-bg: #d7f9e7; /*#F4F4F6*/
+  --color-bg-alt: #c6f7dd; /*#E6E6E9;*/
   --color-surface: #fcfcfc;
   --color-surface-muted: #ededf0;
   --color-border: #b8b8ba;
