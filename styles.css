@@ -5,7 +5,7 @@
 :root {
   /* Neutral Wireframe Palette */
   --color-bg: #e8fcf1; /*#F4F4F6*/
-  --color-bg-alt: #d7f9e7; /*#E6E6E9;*/
+  --color-bg-alt: #f9fefc; /*#E6E6E9;*/
   --color-surface: #fcfcfc;
   --color-surface-muted: #ededf0;
   --color-border: #b8b8ba;
@@ -121,7 +121,7 @@ a {
   top: 0;
   z-index: 100;
   height: var(--nav-height);
-  background-color: rgba(255, 255, 255, 0.92);
+  background-color: var(--color-bg);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--color-border);
 }
@@ -485,7 +485,7 @@ background: linear-gradient(90deg, rgba(102, 83, 114, 1) 20%, rgba(252, 245, 255
    6. FOOTER SECTION
    ========================================================================== */
 .site-footer {
-  background-color: var(--color-bg-alt);
+  background-color: var(--color-bg);
   border-top: 1px solid var(--color-border);
   padding: 64px 0 32px;
 }
