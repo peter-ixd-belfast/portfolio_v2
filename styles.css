@@ -4,9 +4,9 @@
    ========================================================================== */
 :root {
   /* Neutral Wireframe Palette */
-  --color-bg: #ddfaeb; /*#F4F4F6*/
-  --color-bg-alt: #e8fcf1; /*#E6E6E9;*/
-  --color-surface: #fcfcfc;
+  --color-bg: #e3fbee; /*#F4F4F6*/
+  --color-bg-alt: #eefdf5; /*#E6E6E9;*/
+  --color-surface:#f4fdf8;
   --color-surface-muted: #eefdf5;
   --color-border: #b8b8ba;
   --color-border-hover: #a1a3ad;
