@@ -26,7 +26,7 @@
 }
 
 .cs-hero-header {
-  max-width: 780px;
+  max-width: var(--container-max);
   margin-bottom: 40px;
 }
 
