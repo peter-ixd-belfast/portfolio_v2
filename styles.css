@@ -25,7 +25,11 @@
   /* Typography */
   
 
-  --font-sans: .montserrat-body;
+  --font-sans: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+
 
   /* Layout & Spacing */
   --container-max: 1120px;
