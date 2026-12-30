@@ -280,6 +280,11 @@ background: #665372;
 background: linear-gradient(90deg,rgba(102, 83, 114, 1) 60%, rgba(252, 245, 255, 1) 100%);
 }
 
+.rapid7{
+background: #C64815;
+background: linear-gradient(90deg, rgba(198, 72, 21, 1) 60%, rgba(255, 255, 255, 1) 100%);
+}
+
 /* Row 2: Half-width secondary cards (image top, text bottom) */
 .project-card--secondary {
   grid-column: span 1;
