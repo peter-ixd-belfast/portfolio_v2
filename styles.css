@@ -444,8 +444,16 @@ a {
   margin: 0;
   font-size: 0.95rem;
   color: var(--color-text-muted);
-  hanging-punctuation: first;
+  text-indent: -0.45em; /* tweak to match your font */
 }
+
+@supports (hanging-punctuation: first) {
+  .quote p {
+    text-indent: 0;
+    hanging-punctuation: first;
+  }
+}
+
 
 .quote-attribution {
   display: flex;
