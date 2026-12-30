@@ -275,6 +275,11 @@ a {
   grid-template-columns: 1.15fr 1fr;
 }
 
+#same-different{
+background: #665372;
+background: linear-gradient(90deg, rgba(102, 83, 114, 1) 20%, rgba(252, 245, 255, 1) 60%);
+}
+
 /* Row 2: Half-width secondary cards (image top, text bottom) */
 .project-card--secondary {
   grid-column: span 1;
